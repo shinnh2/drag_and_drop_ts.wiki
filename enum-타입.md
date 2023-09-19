@@ -52,5 +52,5 @@ class ProjectState {
 ```
 
 ## 참고
-🔗[공식 가이드북](https://www.typescriptlang.org/ko/docs/handbook/enums.html#handbook-content)
+🔗[공식 핸드북 - enum 타입](https://www.typescriptlang.org/ko/docs/handbook/enums.html#handbook-content)
 🔗[블로그](https://velog.io/@shinnh2/Typescript%EC%9D%98-%EA%B8%B0%EB%B3%B8-%ED%95%B5%EC%8B%AC-%ED%83%80%EC%9E%85#span-stylecolor3178c62-enum-%ED%83%80%EC%9E%85span)
